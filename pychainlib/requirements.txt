@@ -1,0 +1,9 @@
+# pychainlib: direct dependencies only.
+# Python 3.11–3.13. coincurve has no ready build for 3.14 yet.
+
+coincurve>=21,<22             # secp256k1: Bitcoin, Ethereum, TRON
+PyNaCl>=1.6,<2                # ed25519: Solana and Monero
+pycryptodome>=3.24,<5         # keccak256 and ripemd160
+cryptography>=51,<52          # AES-GCM and RSA for wallet.dat
+argon2-cffi>=25.1,<26         # Argon2id: password → file key
+httpx>=0.29,<0.30             # network requests
